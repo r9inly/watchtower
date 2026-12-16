@@ -49,7 +49,7 @@ ${res.watch ? `<h2>Signs of spying</h2><div class="card">${res.watch.checks.map(
 <h2>Protection</h2><div class="card">${(res.protection || []).map((p) => `<div class="c"><span class="d" style="background:${p.ok ? COL.ok : COL.high};width:9px;height:9px;border-radius:50%;flex:none;display:inline-block"></span><span>${esc(p.name)}</span><span style="margin-left:auto;color:#9aa5b4">${esc(R(p.detail))}</span></div>`).join('')}</div>
 <h2>Findings</h2>${F.length ? F.map(finding).join('') : '<div class="card">Nothing found.</div>'}
 ${(res.changes || []).length ? `<h2>Changed since the previous scan</h2><div class="card">${res.changes.slice(0, 60).map((c) => `<div class="c"><b>${c.type === 'added' ? '+' : c.type === 'removed' ? '−' : '~'}</b><span>${esc(c.area)}: ${esc(R(c.name))}</span></div>`).join('')}</div>` : ''}
-<p class="note">Made with Watchtower (github.com/darkwinterr/watchtower). Names, computer names, home-folder paths, emails and IP addresses were replaced with &lt;you&gt;, MY-COMPUTER, &lt;email&gt; and &lt;ip&gt;. Running apps and network connections are not included. Check it before you share it.</p>
+<p class="note">Made with Watchtower (github.com/r9inly/watchtower). Names, computer names, home-folder paths, emails and IP addresses were replaced with &lt;you&gt;, MY-COMPUTER, &lt;email&gt; and &lt;ip&gt;. Running apps and network connections are not included. Check it before you share it.</p>
 </main></body></html>`;
 }
 

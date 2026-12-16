@@ -6,9 +6,9 @@
 A free glass-style security and speed scanner for <b>Windows</b> and <b>macOS</b>.</p>
 
 <p align="center">
-  <a href="https://github.com/darkwinterr/watchtower/releases/latest/download/Watchtower-Setup.exe"><b>⬇ Download for Windows</b></a> ·
-  <a href="https://github.com/darkwinterr/watchtower/releases/latest/download/Watchtower-mac.dmg"><b>⬇ Download for macOS</b></a> ·
-  <a href="https://darkwinterr.github.io/watchtower/">Website</a>
+  <a href="https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-Setup.exe"><b>⬇ Download for Windows</b></a> ·
+  <a href="https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-mac.dmg"><b>⬇ Download for macOS</b></a> ·
+  <a href="https://r9inly.github.io/watchtower/">Website</a>
 </p>
 
 ![Dashboard](docs/img/dashboard.png)
@@ -17,13 +17,13 @@ A free glass-style security and speed scanner for <b>Windows</b> and <b>macOS</b
 
 | Platform | Download | Notes |
 |---|---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [Watchtower-Setup.exe](https://github.com/darkwinterr/watchtower/releases/latest/download/Watchtower-Setup.exe) | Installs to `C:\Program Files\Watchtower` |
-| 🧳 **Windows portable** (no install, for USB sticks) | [Watchtower-portable.zip](https://github.com/darkwinterr/watchtower/releases/latest/download/Watchtower-portable.zip) | Unzip and run `Watchtower.exe` |
-| 🍎 **macOS 12 or newer** (Apple silicon and Intel) | [Watchtower-mac.dmg](https://github.com/darkwinterr/watchtower/releases/latest/download/Watchtower-mac.dmg) | One universal app |
+| 🪟 **Windows 10 / 11** (64-bit) | [Watchtower-Setup.exe](https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-Setup.exe) | Installs to `C:\Program Files\Watchtower` |
+| 🧳 **Windows portable** (no install, for USB sticks) | [Watchtower-portable.zip](https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-portable.zip) | Unzip and run `Watchtower.exe` |
+| 🍎 **macOS 12 or newer** (Apple silicon and Intel) | [Watchtower-mac.dmg](https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-mac.dmg) | One universal app |
 | 🤖 **Android** | Coming soon | |
 | 📱 **iPhone** | Coming soon | |
 
-All versions are on the [Releases](https://github.com/darkwinterr/watchtower/releases) page.
+All versions are on the [Releases](https://github.com/r9inly/watchtower/releases) page.
 
 ## Mac security vs Windows security
 
@@ -284,7 +284,7 @@ The app is not code-signed or notarized yet. Signing certificates cost money eac
 You need Node.js 22 or newer.
 
 ```bash
-git clone https://github.com/darkwinterr/watchtower.git
+git clone https://github.com/r9inly/watchtower.git
 cd watchtower
 npm install
 npm start               # run in dev mode (no installer, no admin gate)
@@ -308,4 +308,4 @@ docs/               website (GitHub Pages) and screenshots
 
 ## License
 
-[MIT](LICENSE) © darkwinterr
+[MIT](LICENSE) © r9inly

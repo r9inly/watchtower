@@ -8,7 +8,7 @@ const zlib = require('zlib');
 const { spawn } = require('child_process');
 
 const MAC = process.platform === 'darwin';
-const RELEASE = 'https://github.com/darkwinterr/watchtower/releases/latest/download/';
+const RELEASE = 'https://github.com/r9inly/watchtower/releases/latest/download/';
 const zipName = (target) => `Watchtower-AdBlocker-${target}.zip`;
 
 const env = (k) => process.env[k] || '';

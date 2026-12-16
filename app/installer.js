@@ -101,8 +101,8 @@ async function install({ desktop = true, desktopDir }, say) {
   const exe = path.join(TARGET, 'Watchtower.exe');
   let size = 0; for (const f of listFiles(TARGET)) { try { size += fs.statSync(f).size; } catch { /* gone */ } }
   await regSet(KEY, 'InstallPath', TARGET); await regSet(KEY, 'Version', VERSION);
-  for (const [n, v, t] of [['DisplayName', 'Watchtower'], ['DisplayVersion', VERSION], ['Publisher', 'darkwinterr'], ['DisplayIcon', exe], ['InstallLocation', TARGET],
-    ['UninstallString', `"${exe}" --uninstall`], ['QuietUninstallString', `"${exe}" --uninstall --quiet`], ['URLInfoAbout', 'https://github.com/darkwinterr/watchtower'],
+  for (const [n, v, t] of [['DisplayName', 'Watchtower'], ['DisplayVersion', VERSION], ['Publisher', 'r9inly'], ['DisplayIcon', exe], ['InstallLocation', TARGET],
+    ['UninstallString', `"${exe}" --uninstall`], ['QuietUninstallString', `"${exe}" --uninstall --quiet`], ['URLInfoAbout', 'https://github.com/r9inly/watchtower'],
     ['NoModify', 1, 'REG_DWORD'], ['NoRepair', 1, 'REG_DWORD'], ['EstimatedSize', Math.round(size / 1024), 'REG_DWORD']]) await regSet(UKEY, n, v, t);
 
   say(90, 'Adding shortcuts');

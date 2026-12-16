@@ -10,7 +10,7 @@ Signing removes these warnings. The build is already set up for it: add the secr
 Add a secret with the `gh` CLI, or on GitHub under **Settings → Secrets and variables → Actions → New repository secret**:
 
 ```
-gh secret set NAME -R darkwinterr/watchtower
+gh secret set NAME -R r9inly/watchtower
 ```
 
 ## Windows

@@ -5,7 +5,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 
-const REPO = 'darkwinterr/watchtower';
+const REPO = 'r9inly/watchtower';
 const API = `https://api.github.com/repos/${REPO}/releases/latest`;
 const ASSET = { win32: 'Watchtower-Setup.exe', darwin: 'Watchtower-mac.dmg' };
 
@@ -28,7 +28,7 @@ async function check(current) {
 // Downloads the installer for this platform. onProgress(pct)
 async function download(info, onProgress = () => {}) {
   if (!info || !info.url) throw new Error('No download for this system in the latest release.');
-  if (!/^https:\/\/github\.com\/darkwinterr\/watchtower\/releases\/download\//.test(info.url)) throw new Error('Unexpected download address.');
+  if (!/^https:\/\/github\.com\/(?:r9inly|darkwinterr)\/watchtower\/releases\/download\//.test(info.url)) throw new Error('Unexpected download address.');
   const dir = path.join(os.tmpdir(), 'WatchtowerUpdate');
   fs.mkdirSync(dir, { recursive: true });
   const file = path.join(dir, path.basename(new URL(info.url).pathname));

@@ -17,7 +17,7 @@
   "build": {
     "appId": "com.darkwinterr.watchtower",
     "productName": "Watchtower",
-    "copyright": "Copyright © 2026 darkwinterr",
+    "copyright": "Copyright © 2026 r9inly",
     "asar": false,
     "directories": {
       "app": "app",

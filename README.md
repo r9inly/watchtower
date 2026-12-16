@@ -2,6 +2,13 @@
 
 <h1 align="center">Watchtower</h1>
 
+<p align="center">
+  <a href="https://github.com/r9inly/watchtower/releases/latest"><img src="https://img.shields.io/github/v/release/r9inly/watchtower?style=flat-square&color=1e40af&labelColor=0b1020&label=version" alt="Latest version"></a>
+  <a href="https://github.com/r9inly/watchtower/releases"><img src="https://img.shields.io/github/downloads/r9inly/watchtower/total?style=flat-square&color=1e40af&labelColor=0b1020" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Windows_·_macOS-1e40af?style=flat-square&labelColor=0b1020" alt="Windows and macOS">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1e40af?style=flat-square&labelColor=0b1020" alt="MIT license"></a>
+</p>
+
 <p align="center"><b>Find spyware, hidden startup tricks and whatever is slowing your computer down, and see exactly how to fix it.</b><br>
 A free glass-style security and speed scanner for <b>Windows</b> and <b>macOS</b>.</p>
 
@@ -9,6 +16,10 @@ A free glass-style security and speed scanner for <b>Windows</b> and <b>macOS</b
   <a href="https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-Setup.exe"><b>⬇ Download for Windows</b></a> ·
   <a href="https://github.com/r9inly/watchtower/releases/latest/download/Watchtower-mac.dmg"><b>⬇ Download for macOS</b></a> ·
   <a href="https://r9inly.github.io/watchtower/">Website</a>
+</p>
+
+<p align="center">
+  <a href="#downloads">Downloads</a> · <a href="#what-it-checks">What it checks</a> · <a href="#install">Install</a> · <a href="#how-to-use-it">How to use it</a> · <a href="#privacy">Privacy</a> · <a href="#faq">FAQ</a> · <a href="#build-from-source">Build from source</a>
 </p>
 
 ![Dashboard](docs/img/dashboard.png)
